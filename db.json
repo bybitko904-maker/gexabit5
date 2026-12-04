@@ -1,0 +1,2245 @@
+{
+  "users": {
+    "bybitko904@gmail.com": {
+      "email": "bybitko904@gmail.com",
+      "createdAt": 1796307052591,
+      "bal": {
+        "USDT": 0,
+        "BTC": 0,
+        "ETH": 0,
+        "SOL": 0,
+        "LTC": 0
+      },
+      "notifs": [
+        {
+          "t": 1796307052136,
+          "title": "Welcome to GexaBit",
+          "body": "Account created and email confirmed. Top up your balance and start trading.",
+          "kind": "info",
+          "read": false
+        }
+      ],
+      "hist": [],
+      "deposits": [],
+      "wd": [],
+      "trades": [],
+      "staked": {},
+      "stakeSince": {},
+      "orders": [],
+      "positions": [],
+      "posHist": [],
+      "verified": true,
+      "refCount": 0,
+      "refEarned": 0,
+      "feesPaid": 0,
+      "refCode": "Q6NVTX4M",
+      "name": "Hdhdh",
+      "pass": "Bookpook7654321",
+      "holdings": {},
+      "kyc": false,
+      "frozen": false,
+      "refBy": "",
+      "updatedAt": 1796307052591
+    },
+    "andrew1681@ukr.net": {
+      "email": "andrew1681@ukr.net",
+      "createdAt": 1796307368514,
+      "bal": {
+        "USDT": 0,
+        "BTC": 0,
+        "ETH": 0,
+        "SOL": 0,
+        "LTC": 0
+      },
+      "notifs": [
+        {
+          "t": 1796307366452,
+          "title": "Welcome to GexaBit",
+          "body": "Account created and email confirmed. Top up your balance and start trading.",
+          "kind": "info",
+          "read": false
+        }
+      ],
+      "hist": [],
+      "deposits": [],
+      "wd": [],
+      "trades": [],
+      "staked": {},
+      "stakeSince": {},
+      "orders": [],
+      "positions": [],
+      "posHist": [],
+      "verified": true,
+      "refCount": 0,
+      "refEarned": 0,
+      "feesPaid": 0,
+      "refCode": "FKMD8ZYM",
+      "name": "kerazon",
+      "pass": "Bookpook7654321",
+      "holdings": {},
+      "kyc": false,
+      "frozen": false,
+      "refBy": "",
+      "updatedAt": 1796307368515
+    },
+    "djdjdh@ukr.net": {
+      "email": "djdjdh@ukr.net",
+      "createdAt": 1796307821399,
+      "bal": {
+        "USDT": 1249882374.7816517,
+        "BTC": 0.046737707982800525,
+        "ETH": 0,
+        "SOL": 1909966.954128441,
+        "LTC": 0
+      },
+      "notifs": [],
+      "hist": [
+        {
+          "t": 1796394053460,
+          "msg": "Sold 1,909,966.954128 SOL @ $65.44"
+        },
+        {
+          "t": 1796394052978,
+          "msg": "Sold 1,909,966.954128 SOL @ $65.44"
+        },
+        {
+          "t": 1796394052553,
+          "msg": "Sold 1,909,966.954128 SOL @ $65.44"
+        },
+        {
+          "t": 1796394052118,
+          "msg": "Sold 1,909,966.954128 SOL @ $65.44"
+        },
+        {
+          "t": 1796394051732,
+          "msg": "Sold 1,909,966.954128 SOL @ $65.44"
+        },
+        {
+          "t": 1796394051351,
+          "msg": "Sold 1,909,966.954128 SOL @ $65.44"
+        },
+        {
+          "t": 1796394050947,
+          "msg": "Sold 1,909,966.954128 SOL @ $65.44"
+        },
+        {
+          "t": 1796394050546,
+          "msg": "Sold 1,909,966.954128 SOL @ $65.44"
+        },
+        {
+          "t": 1796394050185,
+          "msg": "Sold 1,909,966.954128 SOL @ $65.44"
+        },
+        {
+          "t": 1796394043539,
+          "msg": "Sold 1,909,966.954128 SOL @ $65.44"
+        },
+        {
+          "t": 1796394035402,
+          "msg": "Bought 1,803,857.678899 SOL @ $65.44"
+        },
+        {
+          "t": 1796394030089,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394029660,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394029253,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394028828,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394028366,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394025865,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394025464,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394025013,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394024645,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394024175,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394023771,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394023137,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394022753,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394022353,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394021923,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394021479,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394020769,
+          "msg": "Sold 106,109.275229 SOL @ $65.44"
+        },
+        {
+          "t": 1796394017224,
+          "msg": "Bought 102,888.564081 SOL @ $65.44"
+        },
+        {
+          "t": 1796394004888,
+          "msg": "Sold 102,888.564081 SOL @ $65.44"
+        },
+        {
+          "t": 1796393994397,
+          "msg": "Bought 103,077.581651 SOL @ $65.32"
+        },
+        {
+          "t": 1796393992076,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393991628,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393991204,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393990744,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393990316,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393989886,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393989470,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393989050,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393988608,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393988194,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393987797,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393987392,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393986963,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393986640,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393986340,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393986034,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393985700,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393985340,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393984970,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393984558,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393984096,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393983682,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393983278,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393982788,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393982355,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393981872,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393981445,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393981029,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393980607,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393980086,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393979649,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393979213,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393978754,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393978053,
+          "msg": "Sold 3,031.693578 SOL @ $65.32"
+        },
+        {
+          "t": 1796393974939,
+          "msg": "Bought 2,887.327217 SOL @ $65.32"
+        },
+        {
+          "t": 1796393971863,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393971475,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393971089,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393970568,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393970173,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393969840,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393969444,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393969088,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393968611,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393968182,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393967772,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393967346,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393966953,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393966498,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393966048,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393965568,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393965116,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393964484,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393963445,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393961778,
+          "msg": "Sold 144.366361 SOL @ $65.32"
+        },
+        {
+          "t": 1796393955654,
+          "msg": "Bought 72.183180 SOL @ $65.32"
+        },
+        {
+          "t": 1796393949229,
+          "msg": "Sold 72.183180 SOL @ $65.32"
+        },
+        {
+          "t": 1796393922349,
+          "msg": "Bought 72.183180 SOL @ $65.40"
+        },
+        {
+          "t": 1796312452189,
+          "msg": "Withdrawal completed: 777.22 USDT"
+        },
+        {
+          "t": 1796312437929,
+          "msg": "Fee (withdrawal USDT): 1.00 USDT"
+        },
+        {
+          "t": 1796312437929,
+          "msg": "Withdrawal request: 777.220000 USDT → TEA2gTF7fg…"
+        },
+        {
+          "t": 1796312272477,
+          "msg": "Withdrawal completed: 2000 USDT"
+        },
+        {
+          "t": 1796312082946,
+          "msg": "Fee (withdrawal USDT): 1.00 USDT"
+        },
+        {
+          "t": 1796312082945,
+          "msg": "Withdrawal request: 2,000.000000 USDT → TEA2gTF7fg…"
+        },
+        {
+          "t": 1796311748106,
+          "msg": "Joined the GexaBit Card waitlist"
+        },
+        {
+          "t": 1796311679713,
+          "msg": "Bought 0.04673771 BTC @ $53,490.00"
+        },
+        {
+          "t": 1796311661875,
+          "msg": "Deposit credited: 10000 USDT"
+        }
+      ],
+      "deposits": [
+        {
+          "t": 1796311661831,
+          "time": "03/12/2026, 15:27:41",
+          "coin": "USDT",
+          "amt": 10000
+        }
+      ],
+      "wd": [
+        {
+          "t": 1796312082945,
+          "time": "03.12.2026, 16:34:42",
+          "coin": "USDT | TRC20",
+          "amt": 2000,
+          "fee": 1,
+          "addr": "TEA2gTF7fgjzqNporahM1f9c7DznTBDA1t",
+          "status": "completed"
+        },
+        {
+          "t": 1796312437929,
+          "time": "03.12.2026, 16:40:37",
+          "coin": "USDT | TRC20",
+          "amt": 777.22,
+          "fee": 1,
+          "addr": "TEA2gTF7fgjzqNporahM1f9c7DznTBDA1t",
+          "status": "completed"
+        }
+      ],
+      "trades": [
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 124988237.47816516,
+          "price": 65.44,
+          "qty": 1909966.954128441,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:53"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 124988237.47816516,
+          "price": 65.44,
+          "qty": 1909966.954128441,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:52"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 124988237.47816516,
+          "price": 65.44,
+          "qty": 1909966.954128441,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:52"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 124988237.47816516,
+          "price": 65.44,
+          "qty": 1909966.954128441,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:52"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 124988237.47816516,
+          "price": 65.44,
+          "qty": 1909966.954128441,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:51"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 124988237.47816516,
+          "price": 65.44,
+          "qty": 1909966.954128441,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:51"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 124988237.47816516,
+          "price": 65.44,
+          "qty": 1909966.954128441,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:50"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 124988237.47816516,
+          "price": 65.44,
+          "qty": 1909966.954128441,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:50"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 124988237.47816516,
+          "price": 65.44,
+          "qty": 1909966.954128441,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:50"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 124988237.47816516,
+          "price": 65.44,
+          "qty": 1909966.954128441,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:43"
+        },
+        {
+          "side": "buy",
+          "pair": "SOLUSDT",
+          "amount": 118044446.50715598,
+          "price": 65.44,
+          "qty": 1803857.678899083,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:35"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:30"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:29"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:29"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:28"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:28"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:25"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:25"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:25"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:24"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:24"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:23"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:23"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:22"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:22"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:21"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:21"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6943790.971009173,
+          "price": 65.44,
+          "qty": 106109.2752293578,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:20"
+        },
+        {
+          "side": "buy",
+          "pair": "SOLUSDT",
+          "amount": 6733027.633467888,
+          "price": 65.44,
+          "qty": 102888.56408111077,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:17"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 6733027.633467888,
+          "price": 65.44,
+          "qty": 102888.56408111077,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:20:04"
+        },
+        {
+          "side": "buy",
+          "pair": "SOLUSDT",
+          "amount": 6733027.633467888,
+          "price": 65.32,
+          "qty": 103077.58165137614,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:54"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:52"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:51"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:51"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:50"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:50"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:49"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:49"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:49"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:48"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:48"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:47"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:47"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:46"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:46"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:46"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:46"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:45"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:45"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:44"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:44"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:44"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:43"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:43"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:42"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:42"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:41"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:41"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:41"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:40"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:40"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:39"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:39"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:38"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 198030.22451376135,
+          "price": 65.32,
+          "qty": 3031.69357798165,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:38"
+        },
+        {
+          "side": "buy",
+          "pair": "SOLUSDT",
+          "amount": 188600.21382262988,
+          "price": 65.32,
+          "qty": 2887.327217125381,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:34"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:31"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:31"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:31"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:30"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:30"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:29"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:29"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:29"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:28"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:28"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:27"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:27"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:26"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:26"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:26"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:25"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:25"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:24"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:23"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 9430.010691131496,
+          "price": 65.32,
+          "qty": 144.3663608562691,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:21"
+        },
+        {
+          "side": "buy",
+          "pair": "SOLUSDT",
+          "amount": 4715.005345565748,
+          "price": 65.32,
+          "qty": 72.18318042813455,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:15"
+        },
+        {
+          "side": "sell",
+          "pair": "SOLUSDT",
+          "amount": 4715.005345565748,
+          "price": 65.32,
+          "qty": 72.18318042813455,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:19:09"
+        },
+        {
+          "side": "buy",
+          "pair": "SOLUSDT",
+          "amount": 4720.78,
+          "price": 65.4,
+          "qty": 72.18318042813455,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 16:18:42"
+        },
+        {
+          "side": "buy",
+          "pair": "BTCUSDT",
+          "amount": 2500,
+          "price": 53490,
+          "qty": 0.046737707982800525,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "03.12.2026, 16:27:59"
+        }
+      ],
+      "staked": {},
+      "stakeSince": {},
+      "orders": [],
+      "positions": [],
+      "posHist": [],
+      "verified": true,
+      "refCount": 0,
+      "refEarned": 0,
+      "feesPaid": 2,
+      "refCode": "7S9PXUX8",
+      "name": "rhfh",
+      "pass": "Mamonti789",
+      "holdings": {},
+      "kyc": false,
+      "frozen": false,
+      "refBy": "",
+      "updatedAt": 1796394056187,
+      "token": "336e05cd5f472c04b26a5844e1783f01949579a91dcc8d78",
+      "cardWait": true,
+      "supLang": "ru"
+    },
+    "dfghnmasdfbnj@gmail.com": {
+      "email": "dfghnmasdfbnj@gmail.com",
+      "createdAt": 1796374337532,
+      "bal": {
+        "USDT": 478038.036423841,
+        "BTC": 0,
+        "ETH": 0,
+        "SOL": 0,
+        "LTC": 0,
+        "DOT": 72069.65723260079
+      },
+      "notifs": [
+        {
+          "t": 1796393124132,
+          "title": "AML check started",
+          "body": "Assets are temporarily frozen. A repeat transaction is required.",
+          "kind": "warn",
+          "read": false
+        },
+        {
+          "t": 1796392971320,
+          "title": "Withdrawal request created",
+          "body": "478,037.036424 USDT · TEA2gTF7fg…",
+          "kind": "warn",
+          "read": false
+        },
+        {
+          "t": 1796392790900,
+          "title": "Withdrawal completed",
+          "body": "478037.03642384 USDT sent.",
+          "kind": "money",
+          "read": false
+        },
+        {
+          "t": 1796392768617,
+          "title": "Withdrawal request created",
+          "body": "478,037.036424 USDT · TEA2gTF7fg…",
+          "kind": "warn",
+          "read": false
+        },
+        {
+          "t": 1796392272487,
+          "title": "Deposit credited",
+          "body": "+1000 DOT",
+          "kind": "money",
+          "read": false
+        },
+        {
+          "t": 1796374337260,
+          "title": "Welcome to GexaBit",
+          "body": "Account created and email confirmed. Top up your balance and start trading.",
+          "kind": "info",
+          "read": false
+        }
+      ],
+      "hist": [
+        {
+          "t": 1796393124132,
+          "msg": "AML check started, frozen: 478038.036423841 DOT"
+        },
+        {
+          "t": 1796392971314,
+          "msg": "Fee (withdrawal USDT): 1.00 USDT"
+        },
+        {
+          "t": 1796392971313,
+          "msg": "Withdrawal request: 478,037.036424 USDT → TEA2gTF7fg…"
+        },
+        {
+          "t": 1796392790900,
+          "msg": "Withdrawal completed: 478037.03642384 USDT"
+        },
+        {
+          "t": 1796392768605,
+          "msg": "Fee (withdrawal USDT): 1.00 USDT"
+        },
+        {
+          "t": 1796392768605,
+          "msg": "Withdrawal request: 478,037.036424 USDT → TEA2gTF7fg…"
+        },
+        {
+          "t": 1796392592605,
+          "msg": "Sold 72,069.657233 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392591972,
+          "msg": "Sold 72,069.657233 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392591547,
+          "msg": "Sold 72,069.657233 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392591047,
+          "msg": "Sold 72,069.657233 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392590631,
+          "msg": "Sold 72,069.657233 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392590217,
+          "msg": "Sold 72,069.657233 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392589790,
+          "msg": "Sold 72,069.657233 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392589332,
+          "msg": "Sold 72,069.657233 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392588824,
+          "msg": "Sold 72,069.657233 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392587707,
+          "msg": "Sold 72,069.657233 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392586262,
+          "msg": "Sold 72,069.657233 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392582413,
+          "msg": "Bought 69,066.340483 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392578880,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392576880,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392576516,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392575855,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392575406,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392574093,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392571950,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392570427,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392568835,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392568153,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392567385,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392566575,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392565736,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392564762,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392563842,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392561996,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392560612,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392559656,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392558017,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392556938,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392555139,
+          "msg": "Sold 3,003.316750 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392536566,
+          "msg": "Sold 3,003.316750 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392534639,
+          "msg": "Sold 3,003.316750 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392525692,
+          "msg": "Bought 1,001.658375 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392518237,
+          "msg": "Bought 1,001.658375 DOT @ $0.6030"
+        },
+        {
+          "t": 1796392485745,
+          "msg": "Sold 1,000.000000 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392388545,
+          "msg": "Sold 1,000.000000 DOT @ $0.6040"
+        },
+        {
+          "t": 1796392272487,
+          "msg": "Deposit credited: 1000 DOT"
+        }
+      ],
+      "deposits": [
+        {
+          "t": 1796392272474,
+          "time": "04/12/2026, 13:51:12",
+          "coin": "DOT",
+          "amt": 1000
+        }
+      ],
+      "wd": [
+        {
+          "t": 1796392768604,
+          "time": "04.12.2026, 15:59:28",
+          "coin": "USDT | TRC20",
+          "amt": 478037.03642384,
+          "fee": 1,
+          "addr": "TEA2gTF7fgjzqNporahM1f9c7DznTBDA1t",
+          "status": "completed"
+        },
+        {
+          "t": 1796392971313,
+          "time": "04.12.2026, 16:02:51",
+          "coin": "USDT | TRC20",
+          "amt": 478037.03642384,
+          "fee": 1,
+          "addr": "TEA2gTF7fgjzqNporahM1f9c7DznTBDA1t",
+          "status": "processing"
+        }
+      ],
+      "trades": [
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 43458.003311258275,
+          "price": 0.603,
+          "qty": 72069.65723260079,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:32"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 43458.003311258275,
+          "price": 0.603,
+          "qty": 72069.65723260079,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:31"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 43458.003311258275,
+          "price": 0.603,
+          "qty": 72069.65723260079,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:31"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 43458.003311258275,
+          "price": 0.603,
+          "qty": 72069.65723260079,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:31"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 43458.003311258275,
+          "price": 0.603,
+          "qty": 72069.65723260079,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:30"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 43458.003311258275,
+          "price": 0.603,
+          "qty": 72069.65723260079,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:30"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 43458.003311258275,
+          "price": 0.603,
+          "qty": 72069.65723260079,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:29"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 43458.003311258275,
+          "price": 0.603,
+          "qty": 72069.65723260079,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:29"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 43458.003311258275,
+          "price": 0.603,
+          "qty": 72069.65723260079,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:28"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 43458.003311258275,
+          "price": 0.603,
+          "qty": 72069.65723260079,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:27"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 43458.003311258275,
+          "price": 0.603,
+          "qty": 72069.65723260079,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:26"
+        },
+        {
+          "side": "buy",
+          "pair": "DOTUSDT",
+          "amount": 41716.069651741294,
+          "price": 0.604,
+          "qty": 69066.34048301539,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:22"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:18"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:16"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:16"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:15"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:15"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:14"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:11"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:10"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:08"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:08"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:07"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:06"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:05"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:04"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:03"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:01"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:56:00"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:55:59"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:55:58"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:55:56"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1814.003316749585,
+          "price": 0.604,
+          "qty": 3003.316749585406,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:55:55"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1811,
+          "price": 0.603,
+          "qty": 3003.3167495854063,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:55:36"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 1811,
+          "price": 0.603,
+          "qty": 3003.3167495854063,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:55:34"
+        },
+        {
+          "side": "buy",
+          "pair": "DOTUSDT",
+          "amount": 604,
+          "price": 0.603,
+          "qty": 1001.6583747927032,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:55:25"
+        },
+        {
+          "side": "buy",
+          "pair": "DOTUSDT",
+          "amount": 604,
+          "price": 0.603,
+          "qty": 1001.6583747927032,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:55:18"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 604,
+          "price": 0.604,
+          "qty": 1000,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:54:45"
+        },
+        {
+          "side": "sell",
+          "pair": "DOTUSDT",
+          "amount": 604,
+          "price": 0.604,
+          "qty": 1000,
+          "type": "MARKET",
+          "status": "FILLED",
+          "time": "04.12.2026, 15:53:08"
+        }
+      ],
+      "staked": {},
+      "stakeSince": {},
+      "orders": [],
+      "positions": [],
+      "posHist": [],
+      "verified": true,
+      "refCount": 0,
+      "refEarned": 0,
+      "feesPaid": 2,
+      "refCode": "E3V5FGY8",
+      "name": "Dfh",
+      "pass": "Bookpook7654321!",
+      "holdings": {},
+      "kyc": false,
+      "frozen": true,
+      "refBy": "",
+      "updatedAt": 1796393124132,
+      "aml": {
+        "at": 1796393124132,
+        "coin": "DOT",
+        "net": "DOT",
+        "addr": "—",
+        "amt": 478038.036423841,
+        "usd": 478038.036423841,
+        "dep": "04/12/2026, 13:51:12",
+        "conf": ""
+      }
+    },
+    "nikeshopik@ukr.net": {
+      "email": "nikeshopik@ukr.net",
+      "createdAt": 1796384251537,
+      "bal": {
+        "USDT": 10000,
+        "BTC": 0,
+        "ETH": 0,
+        "SOL": 0,
+        "LTC": 0
+      },
+      "notifs": [
+        {
+          "t": 1796384459456,
+          "title": "Deposit credited",
+          "body": "+10000 USDT",
+          "kind": "money",
+          "read": true
+        },
+        {
+          "t": 1796384249830,
+          "title": "Welcome to GexaBit",
+          "body": "Account created and email confirmed. Top up your balance and start trading.",
+          "kind": "info",
+          "read": true
+        }
+      ],
+      "hist": [
+        {
+          "t": 1796384459456,
+          "msg": "Deposit credited: 10000 USDT"
+        }
+      ],
+      "deposits": [
+        {
+          "t": 1796384459390,
+          "time": "04/12/2026, 11:40:59",
+          "coin": "USDT",
+          "amt": 10000
+        }
+      ],
+      "wd": [],
+      "trades": [],
+      "staked": {},
+      "stakeSince": {},
+      "orders": [],
+      "positions": [],
+      "posHist": [],
+      "verified": true,
+      "refCount": 0,
+      "refEarned": 0,
+      "feesPaid": 0,
+      "refCode": "ZZXLPHDS",
+      "name": "vfdsdfgfe",
+      "pass": "Bookpook7654321!",
+      "holdings": {},
+      "kyc": false,
+      "frozen": false,
+      "refBy": "",
+      "updatedAt": 1796394577591
+    }
+  },
+  "prices": {},
+  "chats": {
+    "djdjdh@ukr.net": {
+      "thread": [
+        {
+          "t": 1796312119355,
+          "from": "user",
+          "text": "хуй"
+        },
+        {
+          "t": 1796312127981,
+          "from": "user",
+          "text": "хуй кукуй"
+        },
+        {
+          "t": 1796312175552,
+          "from": "admin",
+          "text": "Залупа"
+        }
+      ],
+      "unreadUser": 0,
+      "unreadAdmin": 2,
+      "last": 1796312175552
+    },
+    "dfghnmasdfbnj@gmail.com": {
+      "thread": [
+        {
+          "t": 1796393055910,
+          "from": "user",
+          "text": "Rjjdnr"
+        },
+        {
+          "t": 1796393067509,
+          "from": "admin",
+          "text": "Ол"
+        }
+      ],
+      "unreadUser": 0,
+      "unreadAdmin": 1,
+      "last": 1796393067509
+    }
+  },
+  "settings": {},
+  "wallets": {
+    "USDT": "Адрес",
+    "LTC": "Адресновый",
+    "BTC": "1EZah8AGbca8n6CeAoqZ7DNcVLhK1Gct2m"
+  },
+  "shift": {},
+  "broadcast": null,
+  "guestContacts": {
+    "djdjdh@ukr.net": "djdjdh@ukr.net",
+    "dfghnmasdfbnj@gmail.com": "dfghnmasdfbnj@gmail.com"
+  }
+}

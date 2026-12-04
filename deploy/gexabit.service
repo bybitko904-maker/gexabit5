@@ -1,0 +1,21 @@
+[Unit]
+Description=GexaBit
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=gexa
+WorkingDirectory=/opt/gexabit
+EnvironmentFile=/opt/gexabit/.env
+ExecStart=/usr/bin/node /opt/gexabit/server.js
+Restart=always
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/opt/gexabit
+
+[Install]
+WantedBy=multi-user.target
